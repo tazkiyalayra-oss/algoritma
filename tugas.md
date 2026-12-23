@@ -23,5 +23,9 @@
 ## Pembahasan 11: SQL LEFT JOIN Keyword
 ## Pembahasan 12: SQL LIKE Keyword
 ## Pembahasan 13: SQL SELECT TOP, LIMIT, and ROWNUM Keyword
-## Pembahasan 14:
-## Pembahasan 15:
+## Pembahasan 14: SQL NOT Keyword
+## Pembahasan 15: SQL NOT NULL Keyword
+## Pembahasan 16: SQL OR Keyword
+## Pembahasan 17: SQL ORDER BY Keyword
+
+

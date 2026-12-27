@@ -1,9 +1,12 @@
 # Transliterasi materi Dart Streams
 
-### Nama: Tazkiya Laila Ramadhani
-### NIM: 1251170148
-### Kelas: 3C - Ilmu Perpustakaan
-### Matkul: Algoritma dan Struktur data
-### Dosen: Pak Al Muhdil Karim, S.IP, M.Hum.
+| date | 2026-12-27 09:00:00 +0700 |
+| --- | --- |
+| title | Dart Streams |
+| group |
+| sorts |
+| terms |
+| owner |
+| description |
 
 ## Pembahasan

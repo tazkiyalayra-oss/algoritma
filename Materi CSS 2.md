@@ -1,6 +1,6 @@
 ---
 date: 2026-12-28 01:49:00 +0700
-title: Transition Timing
+title: CSS Transition Timing
 group: CSS
 sorts: 32
 terms: Programming

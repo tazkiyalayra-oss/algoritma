@@ -1,2 +1,23 @@
+---
+date: 2026-12-27 09:00:00 +0700
+title: JavaLinkedHashSet
+group: JAVA
+sorts:
+terms:
+owner: Tazkiya Laila Ramadhani
+description: Penjelasan JavaLinkedHashSet
+---
 
-materi LinkedHashSet
+## General
+## Attribute
+## Example
+## Code Snippet 1
+## Code Snippet 2
+## Code Snippet 3
+## Code Snippet 4
+## Code Snippet 5
+## Security and Privacy
+## Technical Summary
+## Specifications
+## Compatibility
+## Reference

@@ -1,5 +1,5 @@
 ---
-date: 2026-12-28 11:04:00 +0700
+date: 2026-12-28 01:49:00 +0700
 title: Border Color
 group: Tailwind CSS
 sorts: 32

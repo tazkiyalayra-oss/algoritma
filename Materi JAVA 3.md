@@ -1,11 +1,11 @@
 ---
 date: 2026-12-27 09:00:00 +0700
-title: JavaTreeSet
+title: Java TreeSet
 group: JAVA
-sorts:
-terms:
+sorts: 32
+terms: programming
 owner: Tazkiya Laila Ramadhani
-description: Penjelasan JavaTreeSet
+description: Penjelasan Java TreeSet
 ---
 
 ## General

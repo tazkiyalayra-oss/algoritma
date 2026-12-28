@@ -9,7 +9,10 @@ description: Penjelasan Node.js RasPi Blinking LED
 ---
 
 ## General
+Latihan membuat LED berkedip, GPIO 4 ke resistor, lalu kaki panjang LED, kaki pendek ke GND.
+
 ## Attribute
+- seInterval(): mengulang
 ## Example
 ### Code Snippet 1
 ### Code Snippet 2

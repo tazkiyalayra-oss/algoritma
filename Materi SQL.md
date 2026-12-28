@@ -1,13 +1,27 @@
-# Transliterasi materi SQL Keywords (G-W): GROUP BY - WHERE
+---
+date: 2026-12-27 09:00:00 +0700
+title: SQL Keywords (G-W)
+group: SQL
+sorts:
+terms:
+owner: Tazkiya Laila Ramadhani
+description: Daftar kata kunci SQL dari GROUP BY - WHERE
+---
 
-| date | 2026-12-27 09:00:00 +0700 |
-| --- | --- |
-| title | SQL Keywords |
-| group | (G-M) GROUP BY - WHERE
-| sorts | --- |
-| terms |
-| owner |
-| description |
+## General
+## Attribute
+- 
+## Example
+## Code Snippet 1
+## Code Snippet 2
+## Code Snippet 3
+## Code Snippet 4
+## Code Snippet 5
+## Security and Privacy
+## Technical Summary
+## Specifications
+## Compatibility
+## Reference
 
 ## Pembahasan 1: SQL Group by Keyword
 1. Materi

@@ -1,9 +1,9 @@
 ---
-date: 2026-12-27 09:00:00 +0700
+date: 2026-12-27 00:10:00 +0700
 title: Java LinkedHashSet
 group: JAVA
-sorts:
-terms:
+sorts: 32
+terms: Programming
 owner: Tazkiya Laila Ramadhani
 description: Penjelasan Java LinkedHashSet
 ---

@@ -57,3 +57,4 @@ TailwindCSS versi 2.
 | Internet Explorer 11 | Tidak didukung |
 
 ## Reference
+https://v2.tailwindcss.com/docs/border-radius

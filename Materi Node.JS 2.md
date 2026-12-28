@@ -9,7 +9,14 @@ description: Penjelasan Node.js RasPi GPIO Introduction
 ---
 
 ## General
+GPIO adalah pin menghubungkan Raspberry Pi ke LED, tombol, atau sensor.
+
 ## Attribute
+- new Gpio(pin, arah): menyiapkan pin
+- readSync(): membaca
+- writeSync(): menulis
+- unexport(): melepas pin
+- 
 ## Example
 ### Code Snippet 1
 ### Code Snippet 2

@@ -1,11 +1,11 @@
 ---
 date: 2026-12-27 09:00:00 +0700
-title: JavaLinkedHashSet
+title: Java LinkedHashSet
 group: JAVA
 sorts:
 terms:
 owner: Tazkiya Laila Ramadhani
-description: Penjelasan JavaLinkedHashSet
+description: Penjelasan Java LinkedHashSet
 ---
 
 ## General

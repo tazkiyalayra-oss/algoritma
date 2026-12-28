@@ -22,14 +22,14 @@ Keyword adalah kata yang punya arti khusus di SQL. Halaman ini merangkum keyword
 - PRIMARY KEY, UNIQUE, NOT NULL: aturan kolom
  
 ## Example
-## Code Snippet 1
+### Code Snippet 1
 ```sql
 SELECT Country, COUNT(*) FROM Customers
 GROUP BY Country
 HAVING COUNT(*) > 5;
 ```
 
-## Code Snippet 2
+### Code Snippet 2
 ```sql
 SELECT c.CustomerName, o.OrderID
 FROM Customers c
@@ -37,20 +37,20 @@ LEFT JOIN Orders o ON c.CustomerID = o.CustomerID
 ORDER BY c.CustomerName;
 ```
 
-## Code Snippet 3
+### Code Snippet 3
 ```sql
 INSERT INTO Customers (CustomerName, City)
 VALUES ('Kiya', 'Tanjungpinang');
 ```
 
-## Code Snippet 4
+### Code Snippet 4
 ```sql
 UPDATE Customers
 SET City = 'Jakarta'
 WHERE CustomerID = 1;
 ```
 
-## Code Snippet 5
+### Code Snippet 5
 ```sql
 SELECT City FROM Customers
 UNION

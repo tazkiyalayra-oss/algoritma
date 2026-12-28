@@ -13,6 +13,9 @@ Latihan membuat LED berkedip, GPIO 4 ke resistor, lalu kaki panjang LED, kaki pe
 
 ## Attribute
 - seInterval(): mengulang
+- writeSync(): menyalakan/mematikan
+- clearInterval(): berhenti
+  
 ## Example
 ### Code Snippet 1
 ### Code Snippet 2
@@ -24,3 +27,4 @@ Latihan membuat LED berkedip, GPIO 4 ke resistor, lalu kaki panjang LED, kaki pe
 ## Specifications
 ## Compatibility
 ## Reference
+https://www.w3schools.com/nodejs/nodejs_raspberrypi_blinking_led.asp

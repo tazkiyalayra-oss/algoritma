@@ -1,5 +1,5 @@
 ---
-date: 2026-12-27 00:17:00 +0700
+date: 2026-12-28 00:17:00 +0700
 title: Java LinkedHashSet
 group: JAVA
 sorts: 32

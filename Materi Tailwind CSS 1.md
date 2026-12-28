@@ -21,22 +21,22 @@ Border Radius mengatur kelengkungan sudut.
 <div class="rounded bg-gray-200">Contoh</div>
 ```
 
-## Code Snippet 2
+### Code Snippet 2
 ```html
 <div class="rounded-lg bg-gray-200">Contoh</div>
 ```
 
-## Code Snippet 3
+### Code Snippet 3
 ```html
 <div class="rounded-full bg-gray-200">Contoh</div>
 ```
 
-## Code Snippet 4
+### Code Snippet 4
 ```html
 <div clas="rounded-t-lg bg-gray-200">Contoh</div>
 ```
 
-## Code Snippet 5
+### Code Snippet 5
 ```html
 <div class="rounded-tl-lg-bg-gray-200">Contoh</div>
 ```

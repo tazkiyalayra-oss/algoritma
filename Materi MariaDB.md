@@ -43,9 +43,26 @@ $stmt->execute(['LaskarPelangi']);
 ### Code Snippet 5
 ```php
 try{
-  $pdo = new 
+  $pdo = new PDO('mysql:host=localhost;dbname=perpus', 'app', getenv('DB_PASS'));
+} catch (PDOException $e) {
+    error_log($e->getMessage());
+}
+```
 ## Security and Privacy
+Jangan tulis password di kode, pakai prepared statement, dan jangan tampilkan error asli ke pengguna.
+
 ## Technical Summary
+Aplikasi PHP mengirim query ke server MariaDB.
+
 ## Specifications
+PHP dengan ekstensi mqsqli atau pdo_mysql, dan server MariaDB.
+
 ## Compatibility
+| Teknologi | Status |
+| --- | --- |
+| Php MySqLi | Didukung |
+| PHP PDO | Didukung |
+
 ## Reference
+- https://mariadb.com/docs/connectors/other/mariadb-php-connectors-guide
+- https://www.php.net/manual/en/mysql.php

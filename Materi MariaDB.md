@@ -23,9 +23,27 @@ $conn = new mysqli('localhost','app',getenv('DB_PASS'),'perpus');
 ```
 
 ### Code Snippet 2
+```php
+$conn = new PDO('mysql:host-localhost;dbname=perpus','app',getenv('DB_PASS'));
+```
+
 ### Code Snippet 3
+```php
+foreach ($pdo->query('SELECTjudul FROMbuku') as$row){
+  echo htmlspecialchars($row['judul']);
+}
+```
+
 ### Code Snippet 4
+```php
+$stmt = $pdo->prepare('INSERT INTO buku(judul) VALUES(?)');
+$stmt->execute(['LaskarPelangi']);
+```
+
 ### Code Snippet 5
+```php
+try{
+  $pdo = new 
 ## Security and Privacy
 ## Technical Summary
 ## Specifications

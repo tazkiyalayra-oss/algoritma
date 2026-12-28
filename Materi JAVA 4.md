@@ -1,5 +1,5 @@
 ---
-date: 2026-12-27 00:10:00 +0700
+date: 2026-12-27 00:15:00 +0700
 title: Java LinkedHashSet
 group: JAVA
 sorts: 32
@@ -9,13 +9,20 @@ description: Penjelasan Java LinkedHashSet
 ---
 
 ## General
+LinkedHashSet menyimpan data unik sesuai urutan masuk.
+
 ## Attribute
+- add(): menambah data
+- contains(): mengecek data
+- remove(): menghapus data
+- size(): jumlah data
+  
 ## Example
-## Code Snippet 1
-## Code Snippet 2
-## Code Snippet 3
-## Code Snippet 4
-## Code Snippet 5
+### Code Snippet 1
+### Code Snippet 2
+### Code Snippet 3
+### Code Snippet 4
+### Code Snippet 5
 ## Security and Privacy
 ## Technical Summary
 ## Specifications

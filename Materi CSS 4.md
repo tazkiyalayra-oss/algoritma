@@ -1,5 +1,5 @@
 ---
-date: 2026-12-27 09:00:00 +0700
+date: 2026-12-27 08:39:00 +0700
 title: CSS Animation Timing
 group: CSS
 sorts: 32

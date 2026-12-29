@@ -18,27 +18,27 @@ Timing mengatur pola kecepatan dan jeda animasi. Contoh memakai @keyframes warna
 ## Example
 ### Code Snippet 1
 ```css
-
+.a { animation: warna 3s linear; }
 ```
 
 ### Code Snippet 2
 ```css
-
+.b { animation: warna 3s ease; }
 ```
 
 ### Code Snippet 3
 ```css
-
+.c { animation: warna 3s ease-in; }
 ```
 
 ### Code Snippet 4
 ```css
-
+.d { animation: warna 3s ease-out; }
 ```
 
 ### Code Snippet 5
 ```css
-
+.e { animation: warna 3s ease-in-out 2s; }
 ```
 
 ## Security and Privacy

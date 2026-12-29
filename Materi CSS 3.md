@@ -11,7 +11,7 @@ description: Penjelasan CSS Animations
 ## General
 ## Attribute
 ## Example
-## Code Snippet 1
+### Code Snippet 1
 ## Code Snippet 2
 ## Code Snippet 3
 ## Code Snippet 4

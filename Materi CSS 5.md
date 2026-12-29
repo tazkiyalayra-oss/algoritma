@@ -1,5 +1,5 @@
 ---
-date: 2026-12-27 09:00:00 +0700
+date: 2026-12-27 08:56:00 +0700
 title: CSS Animation Properties
 group: CSS
 sorts: 32
@@ -20,27 +20,27 @@ Properti animasi mengatur pengulangan, arah, dan kondisi animasi. Contoh, memaka
 ## Example
 ### Code Snippet 1
 ```css
-
+.a { animation: warna 2s; animation-iteration-count: 3; }
 ```
 
 ### Code Snippet 2
 ```css
-
+.b { animation: warna 2s infinite; }
 ```
 
 ### Code Snippet 3
 ```css
-
+.c { animation: warna 2s; animation-direction: reverse; }
 ```
 
 ### Code Snippet 4
 ```css
-
+.d { animation: warna 2s; animation-fill-mode: forwards; }
 ```
 
 ### Code Snippet 5
 ```css
-
+.e:hover { animation-play-state: paused; }
 ```
 
 ## Security and Privacy

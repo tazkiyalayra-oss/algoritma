@@ -19,22 +19,27 @@ Transition membuat perubahan nilai CSS terjadi secara halus.
 ## Example
 ### Code Snippet 1
 ```css
+.a { transition: width 1s; } .a:hover { width: 200px; }
 ```
 
 ### Code Snippet 2
 ```css
+.a { transition: width 1s; } .a:hover { width: 200px; }
 ```
 
 ### Code Snippet 3
 ```css
+.c { transition: opacity 0.5s; } .c:hover { opacity: 0.5; }
 ```
 
 ### Code Snippet 4
 ```css
+.d { transition: width 1s, height 1s; }
 ```
 
 ### Code Snippet 5
 ```css
+.d { transition: width 1s, height 1s; }
 ```
 
 ## Security and Privacy

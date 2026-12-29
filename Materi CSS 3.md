@@ -19,27 +19,27 @@ Animation memakai @keyframes untuk membuat gerakan bertahap.
 ## Example
 ### Code Snippet 1
 ```css
-.a { transition: width 2s; transition-timing-function: ease; }
+@keyframes warna { from { color: red; } to { color: blue; } }
 ```
 
 ### Code Snippet 2
-```css
-.b { transition: width 2s; transition-timing-function: linear; }
+```css}
+.a { animatin-name: warna; animation-duration: 3s; } }
 ```
 
 ### Code Snippet 3
 ```css
-.c { transition: width 2s; transition-timing-function: ease-in; }
+@keyframes geser { from { left: 0; } to { left: 200px; } }
 ```
 
 ### Code Snippet 4
 ```css
-.d { transition: width 2s; transition-timing-function: ease-out; }
+.b { position: relative; animation: geser 2s; }
 ```
 
 ### Code Snippet 5
 ```css
-.e { transition: width 2s; transition-timing-function: ease-in-out; }
+@keyframes pudar { 0% { opacity: 0; } 100% { opacity: 1; } }  .c { animation: pudar 1s; }
 ```
 
 ## Security and Privacy

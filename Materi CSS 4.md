@@ -18,27 +18,27 @@ Timing mengatur pola kecepatan dan jeda animasi. Contoh memakai @keyframes warna
 ## Example
 ### Code Snippet 1
 ```css
-.a { transition: width 2s; transition-timing-function: ease; }
+
 ```
 
 ### Code Snippet 2
 ```css
-.b { transition: width 2s; transition-timing-function: linear; }
+
 ```
 
 ### Code Snippet 3
 ```css
-.c { transition: width 2s; transition-timing-function: ease-in; }
+
 ```
 
 ### Code Snippet 4
 ```css
-.d { transition: width 2s; transition-timing-function: ease-out; }
+
 ```
 
 ### Code Snippet 5
 ```css
-.e { transition: width 2s; transition-timing-function: ease-in-out; }
+
 ```
 
 ## Security and Privacy
@@ -57,4 +57,4 @@ Tidak ada spesifikasi khusus.
 | JavaScript | Bisa membaca event transition/animation |
 
 ## Reference
-https://www.w3schools.com/css/css3_animations_timing.asp
+https://www.w3schools.com/css/css3_animations_timing.as
